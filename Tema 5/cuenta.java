@@ -1,7 +1,10 @@
-public class EJERCICIO_2 {
+public class cuenta {
 
     private double saldo;
 
+    public double getSaldo(){
+        return saldo;
+    }
     public void ingreso(double ingreso){
         saldo += ingreso;
 
@@ -14,7 +17,7 @@ public class EJERCICIO_2 {
         return 0;
     }
 
-    public boolean transefericia(EJERCICIO_2 cuentaDestino, double cantidad){
+    public boolean transefericia(cuenta cuentaDestino, double cantidad){
         if (saldo >= cantidad){
             saldo -= cantidad;
             cuentaDestino.ingreso(cantidad);
