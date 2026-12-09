@@ -1,3 +1,5 @@
+package cuenta_bancaria;
+
 public class cuenta {
 
     private double saldo;
